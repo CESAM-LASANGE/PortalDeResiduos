@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portalderesiduos.vercel.app/sitemap.xml
+Sitemap: https://www.portalresiduosms.com.br/sitemap.xml
