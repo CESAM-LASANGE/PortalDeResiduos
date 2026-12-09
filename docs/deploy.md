@@ -1,6 +1,6 @@
 # Publicação do portal (Vercel + Supabase, planos gratuitos)
 
-Mesmo padrão dos outros sites do CESAM: site estático na **Vercel**, com `vercel.json` (cabeçalhos de segurança, CSP, URLs com barra final) e domínio provisório `*.vercel.app`. Os 405 MB de PDFs e imagens do WordPress ficam no **Supabase Storage**, e a Vercel encaminha `/uploads/*` para lá; as URLs do site não mudam. **Publicar e criar contas exige autorização do dono do projeto** (`AGENTS.md`, nível 4).
+Mesmo padrão dos outros sites do CESAM: site estático na **Vercel**, com `vercel.json` (cabeçalhos de segurança, CSP, URLs com barra final) e domínio `www.portalresiduosms.com.br` (Registro.br; o `portalderesiduos.vercel.app` segue como endereço provisório). Os 405 MB de PDFs e imagens do WordPress ficam no **Supabase Storage**, e a Vercel encaminha `/uploads/*` para lá; as URLs do site não mudam. **Publicar e criar contas exige autorização do dono do projeto** (`AGENTS.md`, nível 4).
 
 ```text
 navegador → Vercel (app, ~0,6 MB)
