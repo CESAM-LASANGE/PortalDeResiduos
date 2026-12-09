@@ -352,7 +352,7 @@ test('D3.10: cada linha abre direto o documento do filtro (panorama em "Todos");
 test('D3.11: Produções em uma página, com ações diretas, e sem páginas só de links (NAV-2, NAV-3)', () => {
   const src = read('src/pages/ProductionPages.tsx')
   const hub = src.match(/export function ProductionHub[\s\S]*?\n\}/)[0]
-  assert.match(hub, /production-anchors/)
+  assert.doesNotMatch(hub, /production-anchors/)
   const ids = [...src.matchAll(/\{ id: '([a-z-]+)', eyebrow:/g)].map((m) => m[1])
   // A ordem de cima para baixo está em tests/ordem-producoes-contract.test.mjs.
   assert.deepEqual([...ids].sort(), ['apoio-a-decisao', 'coleta-seletiva', 'compostagem', 'cooperativas', 'disposicao-legal', 'educacao-ambiental', 'materiais-compilados', 'panoramas', 'projeto-valoriza', 'usinas-de-triagem'])
