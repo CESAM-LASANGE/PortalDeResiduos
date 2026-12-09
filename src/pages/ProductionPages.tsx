@@ -54,9 +54,6 @@ const PRODUCOES: Producao[] = [
 export function ProductionHub({ navigate: _navigate }: { navigate: Navigate }) {
   return <>
     <ProductionHero eyebrow="Produtos do convênio" title="Produções do Convênio" description="Um mapa para encontrar estudos, planos, ferramentas e referências desenvolvidos pelo convênio técnico-científico." crumbs={[{ label: 'Início', href: '/' }, { label: 'Produções do Convênio' }]} />
-    <nav className="container production-anchors" aria-label="Produções nesta página">
-      {PRODUCOES.map((producao) => <a key={producao.id} href={`#${producao.id}`}>{producao.title}</a>)}
-    </nav>
     <div className="container production-grid">
       {PRODUCOES.map((producao) => (
         <article key={producao.id} id={producao.id} className="production-card" aria-labelledby={`${producao.id}-titulo`}>

@@ -857,10 +857,7 @@
 .document-library-note { display: grid; gap: 0.6rem; justify-items: start; margin-top: 2.5rem; padding: 1.25rem 1.4rem; background: var(--paper-raised); border: 1px solid var(--line); }
 .document-library-note p { color: var(--ink-soft); font-size: var(--step-small); }
 
-/* Produções do Convênio em uma página (D3.11): âncoras e uma seção por produção. */
-.production-anchors { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; padding-block: 1rem; border-bottom: 1px solid var(--line); }
-.production-anchors a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--step-small); font-weight: 600; color: var(--mata); text-decoration: none; }
-.production-anchors a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
+/* Produções do Convênio em uma página (D3.11): um card por produção, sem lista de atalhos repetindo os títulos. */
 .production-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; padding-block: 1.75rem var(--section-y); }
 /* Mesma linguagem dos cards da tela inicial: rótulo em registro, título em serifa, texto de apoio e a chamada embaixo. */
 .production-card { display: flex; flex-direction: column; gap: 0.5rem; padding: 1.4rem 1.5rem; background: var(--paper-raised); border: 1px solid var(--line); border-top: 3px solid var(--mata); scroll-margin-top: 5.5rem; }

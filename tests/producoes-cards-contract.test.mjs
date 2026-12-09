@@ -10,7 +10,7 @@ test('Produções do Convênio: as produções são cards em grade, não uma lis
   assert.match(hub, /className="container production-grid"/)
   assert.match(hub, /<article key=\{producao\.id\} id=\{producao\.id\} className="production-card"/)
   assert.doesNotMatch(hub, /production-item|production-list/)
-  assert.match(hub, /production-anchors/, 'os atalhos do topo continuam')
+  assert.doesNotMatch(hub, /production-anchors/, 'sem a lista de atalhos que repetia os títulos dos cards')
 })
 
 test('card: rótulo, título, texto e ações, com as ações no pé e cards da mesma altura', () => {

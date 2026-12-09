@@ -39,7 +39,7 @@ Menu: **Início · Municípios (`/cidades/`) · Documentos (`/publicacoes/`) · 
 
 - **Municípios.** `MunicipalityIndex` (CP-06) com ações por linha: "Panorama · PDF" (arquivo) e, nos 15 com plano, "Plano de coleta seletiva" (`primaryDocumentUrl`); link "Ficha" para todos os documentos.
 - **Documentos.** Lista única de `src/data/documents.ts` (novo, fonte única para a página e para a busca): título, tipo, formato, tamanho, URL, página de contexto opcional. Filtros por tipo com contagem. 11 documentos hoje: 2 notas técnicas, 4 artigos/revista, 1 estudo (Panorama e Censo), 2 cartilhas (cooperativas, compostagem), 2 modelos (DOCX, DOC).
-- **Produções do Convênio.** Uma página com âncoras e uma seção por produção (Apoio à decisão, Projeto Valoriza, Educação ambiental, Disposição Legal, Usinas de triagem, Cooperativas), cada uma com a ação principal e o link para a página completa.
+- **Produções do Convênio.** Uma página com uma seção por produção (Apoio à decisão, Projeto Valoriza, Educação ambiental, Disposição Legal, Usinas de triagem, Cooperativas), cada uma com a ação principal e o link para a página completa.
 - **Redirecionamentos internos (sem mudar URL pública):** as rotas de Materiais Compilados e Municípios Contemplados renderizam Documentos ou o índice já filtrado. Depende da ADR-006.
 
 ## Evals

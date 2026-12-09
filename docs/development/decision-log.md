@@ -101,3 +101,8 @@
 - **Decisão do dono do projeto:** o botão que levava aos municípios contemplados dá lugar a um mapa do Estado, com os municípios contemplados em destaque e os demais transparentes; escolher um abre o plano dele. Menos um clique.
 - **Ponto de retorno:** tag `rollback/antes-do-mapa-compostagem` (main em `36450de`). Ver `tasks/active/TASK_design_mapa_compostagem.md`.
 - **Rotas:** a página de municípios contemplados da compostagem vira alias de `/plano-de-compostagem/`.
+
+## 2026-12-09 — Produções do Convênio sem a lista de atalhos
+
+- **Decisão do dono do projeto:** sai a lista de links no topo de Produções do Convênio. Com as produções em cards (PR #20), ela repetia os títulos dos cards logo abaixo e, no celular, parecia conteúdo duplicado. **Revoga** as âncoras da D3.11 (`10-navegacao.md`).
+- **Rotas:** nenhuma URL muda. Os ids das seções (`#panoramas`, `#cooperativas`…) continuam nos cards; nenhuma página do site aponta para eles.
