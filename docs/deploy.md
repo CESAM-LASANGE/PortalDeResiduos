@@ -45,3 +45,7 @@ navegador → Vercel (app, ~0,6 MB)
 - `npm run sync:data` (se `BD/` mudou) e `npm run check:quality` verdes.
 - `node scripts/check-external-links.mjs`: o Drive pode mudar permissões.
 - Textos públicos novos aprovados (handoff de cada `tasks/active/TASK_legado_*.md`).
+
+## Se a Vercel parar de publicar
+
+Em dezembro de 2026 os merges deixaram de gerar deploy: em Settings > Git, a Vercel mostrava "Project Link not found" para o repositório. O conserto foi clicar em **Reconnect** e autorizar o repositório. **Redeploy** no painel reconstrói o mesmo commit antigo; para publicar o `main` atual é preciso um commit novo. Conferir depois em `/robots.txt`, cujo `Sitemap:` deve apontar para o domínio atual.
