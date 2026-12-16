@@ -168,7 +168,7 @@ export const newsRecords: NewsRecord[] = [
     date: '15 de dezembro de 2026',
     category: 'Controle externo',
     excerpt: 'A primeira edição da série Conexão Sustentável reforçou o papel do controle externo na construção de uma gestão pública sustentável.',
-    image: `${ASSET}2021/07/tce-2-removebg-preview-1024x1024.png`,
+    image: `${ASSET}2021/07/convenio-1536x1024.jpg`,
     facts: [{ label: 'Municípios no portal', value: '79' }, { label: 'Série', value: 'Conexão Sustentável' }, { label: 'Realização', value: 'TCE-MS / DEGS' }],
     paragraphs: [
       'O Tribunal de Contas de Mato Grosso do Sul (TCE-MS), por meio da Diretoria Extraordinária de Gestão Sustentável (DEGS), realizou na terça-feira (15) a primeira edição da série Conexão Sustentável. O encontro virtual tratou dos desafios da gestão de resíduos sólidos nos municípios e marcou o lançamento do Portal da Sustentabilidade, plataforma criada para fortalecer a governança pública e a atuação do controle externo.',
