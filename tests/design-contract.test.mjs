@@ -81,7 +81,7 @@ test('D1.5: capa e arquivo mostram as notícias da mais recente para a mais anti
 test('D1.6: o rodapé não tem links sociais sem destino e mantém o e-mail', () => {
   const app = read('src/App.tsx')
   assert.doesNotMatch(app, /href="#(facebook|linkedin)"/)
-  assert.match(app, /href="mailto:contato@portalresiduosms\.online" aria-label="E-mail"/)
+  assert.match(app, /href="mailto:cesam@uems\.br" aria-label="E-mail"/)
 })
 
 test('D1.7: texto cerrado sobre mata usa --cerrado-claro (5,78:1)', () => {
