@@ -70,9 +70,9 @@ test('D1.4: navegação interna usa <Link>, nunca <a href="/…"> nem botão com
 test('D1.5: capa e arquivo mostram as notícias da mais recente para a mais antiga', async () => {
   const { sortByDate } = await import('../src/data/newsDate.ts')
   const datas = [...read('src/pages/NewsPages.tsx').matchAll(/date: '([^']+)'/g)].map((m) => ({ date: m[1] }))
-  assert.equal(datas.length, 8)
+  assert.equal(datas.length, 11)
   const ordem = sortByDate(datas).map((n) => n.date)
-  assert.deepEqual(ordem.slice(0, 3), ['20 de dezembro de 2025', '20 de dezembro de 2025', '15 de dezembro de 2021'])
+  assert.deepEqual(ordem.slice(0, 5), ['15 de dezembro de 2026', '15 de dezembro de 2026', '15 de dezembro de 2026', '20 de dezembro de 2025', '20 de dezembro de 2025'])
   assert.equal(ordem.at(-1), '25 de outubro de 2021')
   assert.doesNotMatch(read('src/components/HomePage.tsx'), /newsRecords\.slice\(0,\s*3\)/)
   assert.match(read('src/pages/NewsPages.tsx'), /export const newsByDate = sortByDate\(newsRecords\)/)
@@ -267,7 +267,7 @@ test('D3.3: a inicial tem três atalhos iguais, sem carimbo, e o GRS a um clique
 test('D3.4: "Em números" só mostra fatos com número (RC-3)', async () => {
   const { numericFacts } = await import('../src/data/newsDate.ts')
   const fatos = [...read('src/pages/NewsPages.tsx').matchAll(/\{ label: '([^']+)', value: '([^']+)' \}/g)].map((m) => ({ label: m[1], value: m[2] }))
-  assert.equal(fatos.length, 24)
+  assert.equal(fatos.length, 33)
   const numericos = numericFacts(fatos).map((f) => f.value)
   assert.ok(numericos.every((v) => /\d/.test(v)))
   assert.deepEqual(numericFacts([{ label: 'Responsabilidade', value: 'Compartilhada' }]), [])

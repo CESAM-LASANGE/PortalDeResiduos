@@ -123,6 +123,9 @@ export const newsSlugs = [
   'porque-devemos-separar-e-descartar-corretamente-nossos-residuos',
   'ms-tem-76-municipios-que-fazem-a-destinacao-adequada-de-residuos-solidos-urbanos-aponta-estudo-da-uniao',
   'ms-lidera-inovacao-regulatoria-em-residuos-solidos-com-o-primeiro-selo-de-sustentabilidade-do-brasil',
+  'ampliacao-do-aterro-sanitario-em-dourados-sera-discutido-em-audiencia-publica-na-quinta-feira',
+  'tce-ms-lanca-portal-da-sustentabilidade-e-debate-gestao-de-residuos-solidos-nos-municipios',
+  'isencao-do-iptu-e-taxa-do-lixo-confira-o-que-muda-em-2027',
 ]
 
 const normalizePath = (path: string) => {
