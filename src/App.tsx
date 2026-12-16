@@ -183,7 +183,8 @@ function Header({ route, path, menuOpen, setMenuOpen, navigate }: { route: Route
         <Link to="/" className="brand" aria-label="Portal Resíduos MS — ir para o início">
           <img src={`${BRAND}portal.png`} alt="Portal Resíduos MS" />
           <img src={`${BRAND}uems.png`} alt="UEMS — Universidade Estadual de Mato Grosso do Sul" className="brand-partner" />
-          <img src={`${BRAND}cesam-mpms.png`} alt="CESAM e Ministério Público de Mato Grosso do Sul" className="brand-partner" />
+          <img src={`${BRAND}cesam.png`} alt="CESAM — Centro de Estudos em Saneamento Ambiental, UEMS" className="brand-partner" />
+          <img src={`${BRAND}mpms.png`} alt="MPMS — Ministério Público de Mato Grosso do Sul" className="brand-partner" />
         </Link>
         <button ref={menuToggleRef} className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'} aria-expanded={menuOpen} aria-controls="main-navigation">
           {menuOpen ? <X size={24} /> : <Menu size={24} />}
